@@ -24,10 +24,10 @@ Here's what I built:
     <img src="https://skillicons.dev/icons?i=firebase,fastapi,django" />
 </a>
 
-## VMs / Deployment:
+## Cloud (DevOps):
 <br>
 <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=docker,bash,linux,nginx,cloudflare,sentry" />
+    <img src="https://skillicons.dev/icons?i=docker,bash,linux,nginx,cloudflare,sentry,azure,python,ansible" />
 </a>
 
 ## AI / Machine Learning:
