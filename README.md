@@ -21,7 +21,7 @@ Here's what I built:
 ## Backend:
 <br>
 <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=firebase,fastapi,django" />
+    <img src="https://skillicons.dev/icons?i=firebase,fastapi,django,nodejs,expressjs" />
 </a>
 
 ## Cloud (DevOps):
