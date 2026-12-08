@@ -27,7 +27,7 @@ Here's what I built:
 ## Cloud (DevOps):
 <br>
 <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=docker,bash,linux,nginx,cloudflare,sentry,azure,python,ansible" />
+    <img src="https://skillicons.dev/icons?i=docker,bash,linux,nginx,cloudflare,sentry,azure,python" />
 </a>
 
 ## AI / Machine Learning:
