@@ -21,29 +21,17 @@ Here's what I built:
 ## Backend:
 <br>
 <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=firebase,fastapi,django,nodejs,expressjs" />
+    <img src="https://skillicons.dev/icons?i=firebase,fastapi,django,nodejs,expressjs,redis" />
 </a>
 
-## Cloud (DevOps):
+## DevOps:
 <br>
 <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=docker,bash,linux,nginx,cloudflare,sentry,azure,python" />
+    <img src="https://skillicons.dev/icons?i=docker,kubernetes,bash,linux,nginx,cloudflare,azure,aws,jenkins,githubactions,terraform,ansible" />
 </a>
 
-## AI / Machine Learning:
+## Databases:
 <br>
 <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=scikitlearn" />
-</a>
-
-## Data Storage:
-<br>
-<a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=postgresql,mysql,mongodb,sqlite" />
-</a>
-
-## Languages:
-<br>
-<a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,python,typescript,javascript,php" />
+    <img src="https://skillicons.dev/icons?i=postgresql,mysql,mongodb" />
 </a>
